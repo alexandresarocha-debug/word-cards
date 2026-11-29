@@ -391,12 +391,26 @@ const CARDS = [
   "meaning": "to break something down into parts so you can understand it, especially language or meaning",
   "quote": "I was still trying to parse the lingual meaning…",
   "example": "She paused, trying to parse what he meant by that.",
-  "page": "",
+  "page": "24",
   "collocations": [
    "parse the meaning",
    "parse a sentence",
    "hard to parse",
    "parse what someone said"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "capped",
+  "pos": "verb",
+  "meaning": "covered the top or end of something, like a lid or cap",
+  "quote": "Golden nodules capped the fingers on these \"hands.\"",
+  "example": "Snow capped the distant peaks.",
+  "page": "25",
+  "collocations": [
+   "snow-capped",
+   "capped with",
+   "capped the bottle"
   ]
  },
  {
