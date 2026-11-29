@@ -12,3 +12,4 @@ Small JPEGs for cards that have an `image` path in `cards.js`. They stay hidden 
 | strewn.jpg | strewn | https://commons.wikimedia.org/wiki/File:Seaweed-strewn_beach_-_geograph.org.uk_-_5534585.jpg | Oliver Dixon | CC BY-SA 2.0 |
 | doused.jpg | doused | https://commons.wikimedia.org/wiki/File:Camp_Atterbury_Douses_Flames_on_Range_DVIDS339611.jpg | Sgt. William Hill | Public domain |
 | brackishness.jpg | brackishness | https://commons.wikimedia.org/wiki/File:Brackish_Lagoon,_Cley_Marshes_-_geograph.org.uk_-_8388689.jpg | Hugh Venables | CC BY-SA 2.0 |
+| whorls.jpg | whorls | https://commons.wikimedia.org/wiki/File:Fingerprint_-_Central_Pocket_Loop_Whorl.jpg | Saurabh R. Patil | CC BY-SA 3.0 |
