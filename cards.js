@@ -1020,5 +1020,18 @@ const CARDS = [
   "run a hand through one's hair nervously",
   "run a hand through one's hair in frustration"
  ]
+},
+{
+ "book": "Aleksei's phrases",
+ "word": "dig one's nails into one's palms",
+ "pos": "idiom",
+ "meaning": "to press the fingernails hard into the palms, usually while clenching the fists, to hold back anger, fear or emotion",
+ "quote": "Marta dug her nails into her palms and smiled at the auditor, though the half-moons they left stayed red long after he had gone.",
+ "example": "Instead of: Marta was furious but tried to hide it from the auditor.",
+ "page": "",
+ "collocations": [
+  "dig one's nails into one's palms to stay calm",
+  "dig one's nails into one's palms until it hurts"
+ ]
 }
 ];
