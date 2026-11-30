@@ -1448,5 +1448,18 @@ const CARDS = [
   "example": "",
   "page": "78",
   "collocations": []
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "wipe one's palms on one's trousers",
+  "pos": "idiom",
+  "meaning": "to drag damp hands down the fabric of one's clothes, a small betrayal of nerves or anticipation",
+  "quote": "Tomas wiped his palms on his trousers, then reached for the door handle and wiped them again.",
+  "example": "Instead of: Tomas was nervous before the interview.",
+  "page": "",
+  "collocations": [
+   "wipe one's palms on one's trousers nervously",
+   "wipe one's palms on one's trousers before a handshake"
+  ]
  }
 ];
