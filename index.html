@@ -18,7 +18,6 @@ h1{font-size:1.1rem;color:#8a6d46;letter-spacing:.08em;text-transform:uppercase;
 .face{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;background:#fff;border:3px solid #8a6d46;border-radius:22px;padding:28px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;box-shadow:0 14px 40px rgba(0,0,0,.12)}
 .front{align-items:center;text-align:center;transform:rotateY(0deg) translateZ(1px)}
 .front .w{font-size:clamp(2.4rem,9vw,4rem);font-weight:bold}.front .p{color:#777;margin-top:8px}
-.front.craft{overflow:hidden}.front.craft .w{width:100%;max-width:100%;font-size:clamp(1rem,3.2vw,1.7rem);line-height:1.32;overflow-wrap:break-word}
 .back{transform:rotateY(180deg) translateZ(1px);font-size:1rem;line-height:1.45}
 .back .m{font-weight:bold;font-size:1.1rem;margin-bottom:14px}.back q{color:#444;display:block;margin-bottom:10px}
 .back .ill{display:none}
@@ -53,8 +52,8 @@ body.qz .clip,body.qz #prev,body.qz #next,body.qz #play,body.qz #shuf,body.qz #c
 <div class="nav"><button id="prev">‹</button><button id="play">Pause</button><span id="count"></span><button id="shuf">Shuffle</button><button id="next">›</button></div>
 <script src="cards.js"></script>
 <script>
-const books=[...new Set(CARDS.map(c=>c.book))];const dk=document.getElementById("deck");dk.innerHTML=`<option value="">All words</option>`+books.map(b=>`<option>${b}</option>`).join("");const cat=c=>{const p=(c.pos||'').toLowerCase();if(p==='structure')return 'Structure';if(p==='metaphor')return 'Metaphor';return p.includes('idiom')?'Idioms':p.includes('phrasal')?'Phrasal verbs':p.startsWith('verb')?'Verbs':p.startsWith('noun')?'Nouns':p.startsWith('adj')?'Adjectives':'Other'};
-const kd=document.getElementById("kind");const kinds=['Idioms','Phrasal verbs','Verbs','Nouns','Adjectives','Structure','Metaphor','Other'].filter(k=>CARDS.some(c=>cat(c)==k));
+const books=[...new Set(CARDS.map(c=>c.book))];const dk=document.getElementById("deck");dk.innerHTML=`<option value="">All words</option>`+books.map(b=>`<option>${b}</option>`).join("");const cat=c=>{const p=(c.pos||'').toLowerCase();return p.includes('idiom')?'Idioms':p.includes('phrasal')?'Phrasal verbs':p.startsWith('verb')?'Verbs':p.startsWith('noun')?'Nouns':p.startsWith('adj')?'Adjectives':'Other'};
+const kd=document.getElementById("kind");const kinds=['Idioms','Phrasal verbs','Verbs','Nouns','Adjectives','Other'].filter(k=>CARDS.some(c=>cat(c)==k));
 kd.innerHTML=`<option value="">All types</option>`+kinds.map(k=>`<option>${k}</option>`).join("");
 const pg=document.getElementById('prog');
 const SK='wordcards-progress-v1';
@@ -76,7 +75,7 @@ function build(){st.innerHTML='';if(!C.length){st.innerHTML='<div class="empty">
 const body=`<div class="m">${c.meaning}</div>${c.quote?`<q>${c.quote}</q>`:""}${c.example?`<q>${c.example}</q>`:""}<div class="col">${c.collocations.map(x=>`<span>${x}</span>`).join("")}</div>`;
 const ill=c.image?`<img class="ill" alt="" src="${c.image}">`:'';
 const picbtn=c.image?`<button type="button" class="picbtn" aria-pressed="false">Picture</button>`:'';
-d.innerHTML=`<div class="inner"><div class="face front${c.book==="Craft"?" craft":""}"><span class="tag">WORD</span><div class="w">${c.word}</div><div class="p">${c.pos}</div><span class="src">tap to flip</span></div>
+d.innerHTML=`<div class="inner"><div class="face front"><span class="tag">WORD</span><div class="w">${c.word}</div><div class="p">${c.pos}</div><span class="src">tap to flip</span></div>
 <div class="face back"><span class="tag">MEANING</span>${body}${ill}<span class="src">${c.book}${c.page?" · "+c.page:""}</span></div></div>${marks(c)}${picbtn}`;
 d.onclick=e=>{if(e.target.closest('.mark')||e.target.closest('.picbtn')||e.target.closest('.ill'))return;if(Date.now()-sw<400)return;const backShown=d.classList.contains('flipped');d.classList.toggle('flipped');if(backShown)closePic(d);reset()};
 d.querySelectorAll('.mark').forEach(b=>b.onclick=e=>{e.stopPropagation();const flag=b.classList.contains('fav')?'star':'learned';setFlag(c,flag);const on=flag==='star'?starred(c):learned(c);d.querySelectorAll(flag==='star'?'.mark.fav':'.mark.learn').forEach(x=>{x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});if(!match(c))filt()});
@@ -84,8 +83,7 @@ const btn=d.querySelector('.picbtn'),img=d.querySelector('img.ill');
 if(btn){const toggle=e=>{e.stopPropagation();const on=d.querySelector('.back').classList.toggle('show-pic');btn.setAttribute('aria-pressed',on?'true':'false');btn.textContent=on?'Hide':'Picture';reset()};btn.onclick=toggle;if(img)img.onclick=toggle}
 if(img)img.onerror=()=>{const b=d.querySelector('.picbtn');if(b)b.remove();img.remove()};
 st.appendChild(d)});show()}
-function fitCraft(d){if(!d||!d.classList||!d.classList.contains('card')||d.classList.contains('hidden'))return;const w=d.querySelector('.front.craft .w');if(!w)return;const face=w.parentElement,pos=face.querySelector('.p');const budget=face.clientHeight-56-((pos&&pos.offsetHeight)||0)-10;if(budget<36)return;let lo=14,hi=Math.max(15,Math.min(40,Math.floor(face.clientWidth/11))),best=lo;while(lo<=hi){const mid=(lo+hi)>>1;w.style.fontSize=mid+'px';if(w.scrollHeight<=budget){best=mid;lo=mid+1}else hi=mid-1}w.style.fontSize=best+'px'}
-function show(){if(!C.length){document.getElementById('count').textContent='0 / 0';return}[...st.children].forEach((d,n)=>{d.classList.toggle('hidden',n!==i);if(n!==i){d.classList.remove('flipped');closePic(d)}});document.getElementById('count').textContent=`${i+1} / ${C.length}`;const cur=st.children[i];if(cur)requestAnimationFrame(()=>fitCraft(cur))}
+function show(){if(!C.length){document.getElementById('count').textContent='0 / 0';return}[...st.children].forEach((d,n)=>{d.classList.toggle('hidden',n!==i);if(n!==i){d.classList.remove('flipped');closePic(d)}});document.getElementById('count').textContent=`${i+1} / ${C.length}`}
 function go(n){if(!C.length)return;i=(i+n+C.length)%C.length;show();reset()}
 function tick(){if(!C.length)return;const d=st.children[i];if(!d||!d.classList.contains('card'))return;if(!d.classList.contains('flipped'))d.classList.add('flipped');else go(1)}
 function reset(){clearInterval(t);if(play)t=setInterval(tick,4000)}
@@ -120,7 +118,6 @@ function mode(m){qmode=m;const quiz=m!=='cards';document.body.classList.toggle('
 mc.onclick=()=>mode('cards');mq.onclick=()=>mode('quiz');mi.onclick=()=>mode('image');
 [dk,kd,pg].forEach(s=>s.addEventListener('change',()=>{if(document.body.classList.contains('qz')){qs=qn=0;ask()}}));
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)reset()});window.addEventListener('pageshow',reset);
-window.addEventListener('resize',()=>fitCraft(st.children[i]));window.addEventListener('load',()=>fitCraft(st.children[i]));
 if('serviceWorker' in navigator){
   navigator.serviceWorker.addEventListener('controllerchange',()=>{
     if(sessionStorage.getItem('wc-reloaded'))return;
