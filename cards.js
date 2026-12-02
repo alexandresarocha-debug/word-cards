@@ -391,12 +391,377 @@ const CARDS = [
   "meaning": "to break something down into parts so you can understand it, especially language or meaning",
   "quote": "I was still trying to parse the lingual meaning…",
   "example": "She paused, trying to parse what he meant by that.",
-  "page": "",
+  "page": "24",
   "collocations": [
    "parse the meaning",
    "parse a sentence",
    "hard to parse",
    "parse what someone said"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "capped",
+  "pos": "verb",
+  "meaning": "covered the top or end of something, like a lid or cap",
+  "quote": "Golden nodules capped the fingers on these \"hands.\"",
+  "example": "Snow capped the distant peaks.",
+  "page": "25",
+  "collocations": [
+   "snow-capped",
+   "capped with",
+   "capped the bottle"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "loom over",
+  "pos": "phrasal verb",
+  "meaning": "to stand or rise above someone in a way that feels imposing",
+  "quote": "\"Interesting,\" she said in a flat tone as she loomed over us, wiping the cobwebs from her clothing.",
+  "example": "She loomed over the desk until he closed the book.",
+  "page": "28",
+  "collocations": [
+   "loom over someone",
+   "loomed over us",
+   "looming over"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "work oneself into",
+  "pos": "phrasal verb",
+  "meaning": "to stir yourself, step by step, into a strong emotion or state",
+  "quote": "She seemed close to working herself into a bout of hysteria.",
+  "example": "She worked herself into a state before the train had even left.",
+  "page": "28",
+  "collocations": [
+   "work oneself into a state",
+   "work oneself into a frenzy",
+   "work oneself into hysterics"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "bout",
+  "pos": "noun",
+  "meaning": "a short period of intense activity, feeling, or illness",
+  "quote": "She seemed close to working herself into a bout of hysteria.",
+  "example": "A short bout of rain sent everyone under the awning.",
+  "page": "28",
+  "collocations": [
+   "a bout of hysteria",
+   "a bout of illness",
+   "a coughing bout"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "lunging",
+  "pos": "adj.",
+  "meaning": "plunging suddenly forward, as in a swoop or a lunge",
+  "quote": "even the rough brown bark of the pines or the ordinary lunging swoop of a woodpecker came to me as a kind of minor revelation.",
+  "example": "He made a lunging grab for the falling cup.",
+  "page": "37",
+  "collocations": [
+   "a lunging swoop",
+   "a lunging grab",
+   "lunging forward"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "reverie",
+  "pos": "noun",
+  "meaning": "a state of dreamy thought, lost to what is around you",
+  "quote": "But my reverie was soon tempered by disastrous news.",
+  "example": "A door slamming ended his reverie.",
+  "page": "37",
+  "collocations": [
+   "lost in reverie",
+   "break a reverie",
+   "a private reverie"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "donned",
+  "pos": "verb",
+  "meaning": "put on clothing or gear",
+  "quote": "We both had donned our breathing masks to keep out the spores, even though it was too late for me.",
+  "example": "He donned the spare helmet and ducked into the tunnel.",
+  "page": "40",
+  "collocations": [
+   "don a mask",
+   "don a uniform",
+   "donned his coat"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "corona",
+  "pos": "noun",
+  "meaning": "a ring or halo of light around something",
+  "quote": "The surveyor was now surrounded by a corona of the white phosphorescence from the walls.",
+  "example": "A corona of porch light hung in the fog.",
+  "page": "43",
+  "collocations": [
+   "a corona of light",
+   "a pale corona",
+   "the solar corona"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "overwrought",
+  "pos": "adj.",
+  "meaning": "strained and overly emotional; of art, too elaborate",
+  "quote": "My mother was an overwrought artist who achieved some success but was a little too fond of alcohol",
+  "example": "The speech was sincere, and a little overwrought.",
+  "page": "44",
+  "collocations": [
+   "overwrought nerves",
+   "an overwrought style",
+   "emotionally overwrought"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "netted from",
+  "pos": "phrasal verb",
+  "meaning": "caught and drew away, as if with a net; here, her attention slipped off",
+  "quote": "Inevitably my focus netted from my parents' useless lectures of worry over my chronic introversion",
+  "example": "My attention netted from his warning and onto the clock.",
+  "page": "45",
+  "collocations": [
+   "netted from",
+   "attention netted from",
+   "focus netted from"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "intuit",
+  "pos": "verb",
+  "meaning": "to sense or understand something without being told or shown",
+  "quote": "The beetles and dragonflies were harder to identify, their life cycles harder to intuit",
+  "example": "From the silence, she intuited that the answer was no.",
+  "page": "45",
+  "collocations": [
+   "hard to intuit",
+   "intuit a meaning",
+   "intuit the pattern"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "eschewed",
+  "pos": "verb",
+  "meaning": "deliberately stayed away from; refused to use or take part in",
+  "quote": "In all of this, I eschewed books on ecology or biology.",
+  "example": "She eschewed the elevator and took the stairs.",
+  "page": "45",
+  "collocations": [
+   "eschew violence",
+   "eschew publicity",
+   "eschewed in favor of"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "jury-rigged",
+  "pos": "verb",
+  "meaning": "put together in a makeshift, improvised way",
+  "quote": "I even jury-rigged a waterproof light to a waterproof camera",
+  "example": "We jury-rigged a shelf out of bricks and a plank.",
+  "page": "46",
+  "collocations": [
+   "jury-rig a light",
+   "jury-rigged repair",
+   "jury-rig something together"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "whorls",
+  "pos": "noun",
+  "meaning": "spiral or coiled patterns, like a fingerprint or a snail's trail",
+  "quote": "the surveyor could see glints and whorls as of the trails of snails or slugs.",
+  "example": "The shell was covered in tight, pale whorls.",
+  "page": "48",
+  "image": "images/whorls.jpg",
+  "collocations": [
+   "fingerprint whorls",
+   "spiral whorls",
+   "whorls of a shell"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "yet still",
+  "pos": "noun phrase",
+  "meaning": "even so; nevertheless, in spite of what came just before",
+  "quote": "All I could see was what I had seen when I had stared back at the border on our way to base camp: a fuzzy white blankness. Yet still I knew it could not be human.",
+  "example": "The room was empty. Yet still I lowered my voice.",
+  "page": "52",
+  "collocations": [
+   "yet still",
+   "and yet still",
+   "yet still I knew"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "slant",
+  "pos": "noun",
+  "meaning": "a slope or tilt away from level or upright",
+  "quote": "I imagined such a creature might correct for the slant of the stairs much like a geo-stabilizing camera would correct for bumps in a track.",
+  "example": "Rain ran along the slant of the roof and into the barrel.",
+  "page": "54",
+  "collocations": [
+   "the slant of",
+   "at a slant",
+   "a slight slant"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "mire",
+  "pos": "verb",
+  "meaning": "to bog something down in stickiness so it can hardly move",
+  "quote": "the way in which the stickiness seemed to mire us even as we managed to keep moving",
+  "example": "Snow mired the car halfway up the lane.",
+  "page": "58",
+  "collocations": [
+   "mire the wheels",
+   "mired in mud",
+   "mire someone"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "squiggles",
+  "pos": "noun",
+  "meaning": "short, wavy, irregular lines or marks",
+  "quote": "Then I settled down and stared at it until it became just a series of squiggles and circles.",
+  "example": "The signature had faded into a few squiggles.",
+  "page": "73",
+  "collocations": [
+   "squiggles and circles",
+   "ink squiggles",
+   "a series of squiggles"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "unmoored",
+  "pos": "adj.",
+  "meaning": "cut loose from what anchors you; drifting and unsteady",
+  "quote": "I felt unmoored, drifting, once again.",
+  "example": "Without the routine, he felt unmoored by noon.",
+  "page": "73",
+  "collocations": [
+   "feel unmoored",
+   "unmoored and drifting",
+   "left unmoored"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "faceted",
+  "pos": "adj.",
+  "meaning": "cut into flat faces, like a gem, so the surface breaks the light",
+  "quote": "I saw each drop fall as a perfect, faceted liquid diamond, refracting light even in the gloom",
+  "example": "Each faceted drop hung on the wire and caught the light.",
+  "page": "74",
+  "collocations": [
+   "faceted crystal",
+   "faceted surface",
+   "a faceted gem"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "welter",
+  "pos": "noun",
+  "meaning": "a confused, tumbling mass of things all at once",
+  "quote": "So I walked outside, into the welter of the stinging water, the gusting pockets of wind.",
+  "example": "She opened the door into a welter of wind and spray.",
+  "page": "75",
+  "collocations": [
+   "a welter of",
+   "into the welter",
+   "a welter of rain"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "snuff out",
+  "pos": "phrasal verb",
+  "meaning": "to put out a flame or light; to end something abruptly",
+  "quote": "As I watched, the flicker moved to the left and up slightly before being snuffed out",
+  "example": "A gust snuffed out the lantern, and the path went dark.",
+  "page": "",
+  "collocations": [
+   "snuff out a flame",
+   "snuff out a candle",
+   "snuffed out"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "thready",
+  "pos": "adj.",
+  "meaning": "thin and weak, frayed like a thread",
+  "quote": "Our relationship had been thready for a while",
+  "example": "The signal was thready, breaking up every few words.",
+  "page": "77",
+  "collocations": [
+   "a thready pulse",
+   "thready voice",
+   "a thready bond"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "gregarious",
+  "pos": "adj.",
+  "meaning": "fond of other people's company; sociable",
+  "quote": "in part because he was gregarious and I preferred solitude.",
+  "example": "He was gregarious with strangers and quiet at home.",
+  "page": "77",
+  "collocations": [
+   "gregarious by nature",
+   "a gregarious host",
+   "gregarious animals"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "scuttle",
+  "pos": "verb",
+  "meaning": "to deliberately sink a boat; also, to wreck a plan on purpose",
+  "quote": "I would have found you frivolous and wished really hard for the turtles to scuttle your boat.",
+  "example": "Rather than let the patrol take it, they scuttled the boat.",
+  "page": "78",
+  "collocations": [
+   "scuttle a boat",
+   "scuttle a ship",
+   "scuttle the plan"
+  ]
+ },
+ {
+  "book": "Annihilation",
+  "word": "searing",
+  "pos": "adj.",
+  "meaning": "burning, or so intense it feels like heat",
+  "quote": "By morning, it had stopped raining and the sky was a searing blue, almost devoid of clouds.",
+  "example": "They walked all morning under a searing sun.",
+  "page": "83",
+  "collocations": [
+   "searing blue",
+   "searing heat",
+   "searing sun"
   ]
  },
  {
@@ -1034,43 +1399,93 @@ const CARDS = [
   "dig one's nails into one's palms until it hurts"
  ]
 },
-{
- "book": "Aleksei's phrases",
- "word": "wipe one's palms on one's trousers",
- "pos": "idiom",
- "meaning": "to drag damp hands down the fabric of one's clothes, a small betrayal of nerves or anticipation",
- "quote": "Tomas wiped his palms on his trousers, then reached for the door handle and wiped them again.",
- "example": "Instead of: Tomas was nervous before the interview.",
- "page": "",
- "collocations": [
-  "wipe one's palms on one's trousers nervously",
-  "wipe one's palms on one's trousers before a handshake"
- ]
-},
-{
- "book": "Aleksei's phrases",
- "word": "draw a shaky breath",
- "pos": "idiom",
- "meaning": "to inhale unsteadily, the air catching or trembling, as the body tries to steady itself against fear, grief or strong emotion",
- "quote": "Ines drew a shaky breath, smoothed the folded page against the lectern, and began again, her voice thinner than she had intended.",
- "example": "Instead of: Ines was overwhelmed with grief as she began to read the eulogy.",
- "page": "",
- "collocations": [
-  "draw a shaky breath before speaking",
-  "draw a shaky breath and steady oneself"
- ]
-},
-{
- "book": "Aleksei's phrases",
- "word": "pace the floor",
- "pos": "idiom",
- "meaning": "to walk back and forth restlessly, the body spending the energy that worry cannot",
- "quote": "By midnight she was pacing the floor, one hand pressed to her mouth, the boards creaking out each lap of her fear.",
- "example": "Instead of: She was very anxious about the results.",
- "page": "",
- "collocations": [
-  "pace the floor all night",
-  "pace the floor waiting for news"
- ]
-}
+ {
+  "book": "Craft",
+  "word": "The surveyor spat into the grass, regarded me closely.",
+  "pos": "structure",
+  "meaning": "Two actions in a row with no 'and', placed before the dialogue so the gesture speaks first.",
+  "quote": "Annihilation",
+  "example": "",
+  "page": "",
+  "collocations": []
+ },
+ {
+  "book": "Craft",
+  "word": "It wasn't really a question; a kind of pity or disgust infused her voice.",
+  "pos": "structure",
+  "meaning": "Name what the line isn't, then show the emotion seeping into the voice.",
+  "quote": "Annihilation",
+  "example": "",
+  "page": "",
+  "collocations": []
+ },
+ {
+  "book": "Craft",
+  "word": "The surveyor ignored that, said, \"What do we do now?\"",
+  "pos": "structure",
+  "meaning": "A comma replaces 'and', fusing the dismissal and the question into one clipped motion.",
+  "quote": "Annihilation",
+  "example": "",
+  "page": "",
+  "collocations": []
+ },
+ {
+  "book": "Craft",
+  "word": "I hardly noticed it, intent on my meal.",
+  "pos": "structure",
+  "meaning": "Short main clause, then a trailing adjective phrase that gives the reason without 'because'.",
+  "quote": "Annihilation",
+  "example": "",
+  "page": "",
+  "collocations": []
+ },
+ {
+  "book": "Craft",
+  "word": "We reveled in this construct so much, for so long, that it was a wave that did not break until after we were married\u00a0.\u00a0.\u00a0.\u00a0and then it destroyed us over time, in depressingly familiar ways.",
+  "pos": "metaphor",
+  "meaning": "A relationship as a wave that keeps building and only breaks later, so the collapse feels inevitable and slow.",
+  "quote": "Annihilation, p. 78",
+  "example": "",
+  "page": "78",
+  "collocations": []
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "wipe one's palms on one's trousers",
+  "pos": "idiom",
+  "meaning": "to drag damp hands down the fabric of one's clothes, a small betrayal of nerves or anticipation",
+  "quote": "Tomas wiped his palms on his trousers, then reached for the door handle and wiped them again.",
+  "example": "Instead of: Tomas was nervous before the interview.",
+  "page": "",
+  "collocations": [
+   "wipe one's palms on one's trousers nervously",
+   "wipe one's palms on one's trousers before a handshake"
+  ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "draw a shaky breath",
+  "pos": "idiom",
+  "meaning": "to inhale unsteadily, the air catching or trembling, as the body tries to steady itself against fear, grief or strong emotion",
+  "quote": "Ines drew a shaky breath, smoothed the folded page against the lectern, and began again, her voice thinner than she had intended.",
+  "example": "Instead of: Ines was overwhelmed with grief as she began to read the eulogy.",
+  "page": "",
+  "collocations": [
+   "draw a shaky breath before speaking",
+   "draw a shaky breath and steady oneself"
+  ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "pace the floor",
+  "pos": "idiom",
+  "meaning": "to walk back and forth restlessly, the body spending the energy that worry cannot",
+  "quote": "By midnight she was pacing the floor, one hand pressed to her mouth, the boards creaking out each lap of her fear.",
+  "example": "Instead of: She was very anxious about the results.",
+  "page": "",
+  "collocations": [
+   "pace the floor all night",
+   "pace the floor waiting for news"
+  ]
+ }
 ];
