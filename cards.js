@@ -1059,5 +1059,18 @@ const CARDS = [
   "draw a shaky breath before speaking",
   "draw a shaky breath and steady oneself"
  ]
+},
+{
+ "book": "Aleksei's phrases",
+ "word": "pace the floor",
+ "pos": "idiom",
+ "meaning": "to walk back and forth restlessly, the body spending the energy that worry cannot",
+ "quote": "By midnight she was pacing the floor, one hand pressed to her mouth, the boards creaking out each lap of her fear.",
+ "example": "Instead of: She was very anxious about the results.",
+ "page": "",
+ "collocations": [
+  "pace the floor all night",
+  "pace the floor waiting for news"
+ ]
 }
 ];
