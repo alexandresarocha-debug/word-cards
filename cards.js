@@ -1487,5 +1487,18 @@ const CARDS = [
    "pace the floor all night",
    "pace the floor waiting for news"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "a lump rises in one's throat",
+  "pos": "idiom",
+  "meaning": "to feel the throat tighten with emotion, such as grief, tenderness, or gratitude, so that speech becomes difficult",
+  "quote": "When the old conductor lifted his baton for the last time, a lump rose in Clara's throat, and she gripped her violin until the first note steadied her.",
+  "example": "Instead of: Clara was overwhelmed with sadness and gratitude as the old conductor retired.",
+  "page": "",
+  "collocations": [
+   "a lump rises in one's throat at the farewell",
+   "swallow past the lump in one's throat"
+  ]
  }
 ];
