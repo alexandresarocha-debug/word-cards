@@ -1321,7 +1321,8 @@ const CARDS = [
    "clear one's throat nervously",
    "clear one's throat before speaking"
   ]
- },{
+ },
+ {
   "book": "Aleksei's phrases",
   "word": "twist one's ring",
   "pos": "idiom",
@@ -1334,71 +1335,71 @@ const CARDS = [
    "twist one's ring while waiting"
   ]
  },
-{
- "book": "Aleksei's phrases",
- "word": "chew the inside of one's cheek",
- "pos": "idiom",
- "meaning": "to worry the soft flesh of the inner cheek between the teeth, a private sign of nerves, anxiety, or held-back words",
- "quote": "Marta chewed the inside of her cheek while the doctor turned the page, tasting a faint copper of her own making.",
- "example": "Instead of: Marta was anxious while the doctor read her results.",
- "page": "",
- "collocations": [
-  "chew the inside of one's cheek nervously",
-  "chew the inside of one's cheek while waiting"
- ]
-},
-{
- "book": "Aleksei's phrases",
- "word": "avert one's gaze",
- "pos": "idiom",
- "meaning": "to turn one's eyes away deliberately, often to avoid contact or conceal feeling",
- "quote": "She averted her gaze and studied the grain of the table, as though the wood might absolve her.",
- "example": "Instead of: She was ashamed of what she had said.",
- "page": "",
- "collocations": [
-  "avert one's gaze in shame",
-  "avert one's gaze from someone"
- ]
-},
-{
- "book": "Aleksei's phrases",
- "word": "pinch the bridge of one's nose",
- "pos": "idiom",
- "meaning": "to squeeze the top of the nose between thumb and forefinger, usually with eyes closed, to signal fatigue, strain or suppressed exasperation",
- "quote": "He closed his eyes and pinched the bridge of his nose, holding the pose until the ringing in his ears subsided.",
- "example": "Instead of: He was exhausted and exasperated.",
- "page": "",
- "collocations": [
-  "pinch the bridge of one's nose in frustration",
-  "pinch the bridge of one's nose and sigh"
- ]
-},
-{
- "book": "Aleksei's phrases",
- "word": "run a hand through one's hair",
- "pos": "idiom",
- "meaning": "to drag the fingers back through the hair, a gesture of frustration, fatigue, or nervous uncertainty",
- "quote": "He ran a hand through his hair, then did it again, as though the verdict might be combed out of him.",
- "example": "Instead of: He was anxious about the verdict.",
- "page": "",
- "collocations": [
-  "run a hand through one's hair nervously",
-  "run a hand through one's hair in frustration"
- ]
-},
-{
- "book": "Aleksei's phrases",
- "word": "dig one's nails into one's palms",
- "pos": "idiom",
- "meaning": "to press the fingernails hard into the palms, usually while clenching the fists, to hold back anger, fear or emotion",
- "quote": "Marta dug her nails into her palms and smiled at the auditor, though the half-moons they left stayed red long after he had gone.",
- "example": "Instead of: Marta was furious but tried to hide it from the auditor.",
- "page": "",
- "collocations": [
-  "dig one's nails into one's palms to stay calm",
-  "dig one's nails into one's palms until it hurts"
- ]
-},
+ {
+  "book": "Aleksei's phrases",
+  "word": "chew the inside of one's cheek",
+  "pos": "idiom",
+  "meaning": "to worry the soft flesh of the inner cheek between the teeth, a private sign of nerves, anxiety, or held-back words",
+  "quote": "Marta chewed the inside of her cheek while the doctor turned the page, tasting a faint copper of her own making.",
+  "example": "Instead of: Marta was anxious while the doctor read her results.",
+  "page": "",
+  "collocations": [
+   "chew the inside of one's cheek nervously",
+   "chew the inside of one's cheek while waiting"
+  ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "avert one's gaze",
+  "pos": "idiom",
+  "meaning": "to turn one's eyes away deliberately, often to avoid contact or conceal feeling",
+  "quote": "She averted her gaze and studied the grain of the table, as though the wood might absolve her.",
+  "example": "Instead of: She was ashamed of what she had said.",
+  "page": "",
+  "collocations": [
+   "avert one's gaze in shame",
+   "avert one's gaze from someone"
+  ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "pinch the bridge of one's nose",
+  "pos": "idiom",
+  "meaning": "to squeeze the top of the nose between thumb and forefinger, usually with eyes closed, to signal fatigue, strain or suppressed exasperation",
+  "quote": "He closed his eyes and pinched the bridge of his nose, holding the pose until the ringing in his ears subsided.",
+  "example": "Instead of: He was exhausted and exasperated.",
+  "page": "",
+  "collocations": [
+   "pinch the bridge of one's nose in frustration",
+   "pinch the bridge of one's nose and sigh"
+  ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "run a hand through one's hair",
+  "pos": "idiom",
+  "meaning": "to drag the fingers back through the hair, a gesture of frustration, fatigue, or nervous uncertainty",
+  "quote": "He ran a hand through his hair, then did it again, as though the verdict might be combed out of him.",
+  "example": "Instead of: He was anxious about the verdict.",
+  "page": "",
+  "collocations": [
+   "run a hand through one's hair nervously",
+   "run a hand through one's hair in frustration"
+  ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "dig one's nails into one's palms",
+  "pos": "idiom",
+  "meaning": "to press the fingernails hard into the palms, usually while clenching the fists, to hold back anger, fear or emotion",
+  "quote": "Marta dug her nails into her palms and smiled at the auditor, though the half-moons they left stayed red long after he had gone.",
+  "example": "Instead of: Marta was furious but tried to hide it from the auditor.",
+  "page": "",
+  "collocations": [
+   "dig one's nails into one's palms to stay calm",
+   "dig one's nails into one's palms until it hurts"
+  ]
+ },
  {
   "book": "Craft",
   "word": "The surveyor spat into the grass, regarded me closely.",
@@ -1441,7 +1442,7 @@ const CARDS = [
  },
  {
   "book": "Craft",
-  "word": "We reveled in this construct so much, for so long, that it was a wave that did not break until after we were married\u00a0.\u00a0.\u00a0.\u00a0and then it destroyed us over time, in depressingly familiar ways.",
+  "word": "We reveled in this construct so much, for so long, that it was a wave that did not break until after we were married . . . and then it destroyed us over time, in depressingly familiar ways.",
   "pos": "metaphor",
   "meaning": "A relationship as a wave that keeps building and only breaks later, so the collapse feels inevitable and slow.",
   "quote": "Annihilation, p. 78",
@@ -1499,6 +1500,19 @@ const CARDS = [
   "collocations": [
    "a lump rises in one's throat at the farewell",
    "swallow past the lump in one's throat"
+  ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "hug oneself",
+  "pos": "idiom",
+  "meaning": "to wrap one's arms around one's own body, as if to hold in warmth, grief, or fragile composure",
+  "quote": "After the last guest left, she stood in the doorway and hugged herself, her fingers pressed into her elbows against a chill the evening did not hold.",
+  "example": "Instead of: She felt lonely and cold after the guests left.",
+  "page": "",
+  "collocations": [
+   "hug oneself against the cold",
+   "hug oneself for comfort"
   ]
  }
 ];
