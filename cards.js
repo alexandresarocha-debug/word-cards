@@ -1514,5 +1514,18 @@ const CARDS = [
    "hug oneself against the cold",
    "hug oneself for comfort"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "a hush falls over",
+  "pos": "idiom",
+  "meaning": "a sudden, spreading quiet settles on a place or crowd, signalling awe, attention or held anticipation",
+  "quote": "When the first rocket broke gold above the harbor, a hush fell over the quay, and even the fishmongers stopped crying their prices to tilt their faces to the sky.",
+  "example": "Instead of: Everyone at the harbor festival was amazed by the fireworks.",
+  "page": "",
+  "collocations": [
+   "a hush falls over the crowd",
+   "a hush falls over the room"
+  ]
  }
 ];
