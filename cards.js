@@ -1527,5 +1527,18 @@ const CARDS = [
    "a hush falls over the crowd",
    "a hush falls over the room"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "sidle up to",
+  "pos": "idiom",
+  "meaning": "to approach someone or something sideways and unobtrusively, in a casual, furtive, or ingratiating way, as if hoping not to be noticed until the last moment",
+  "quote": "Joaquim sidled up to the fig seller's stall, hands clasped behind his back and whistling at the awnings, until her eyes drifted to the next customer.",
+  "example": "Instead of: Joaquim wanted to steal a fig without being noticed.",
+  "page": "",
+  "collocations": [
+   "sidle up to someone at a party",
+   "sidle up to the bar"
+  ]
  }
 ];
