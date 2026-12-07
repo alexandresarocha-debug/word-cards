@@ -1540,5 +1540,18 @@ const CARDS = [
    "sidle up to someone at a party",
    "sidle up to the bar"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "the road unspools",
+  "pos": "idiom",
+  "meaning": "a road or path seems to unwind ahead of a traveller as they move, suggesting distance, momentum and wide-open possibility",
+  "quote": "Past the last petrol station, the road unspooled ahead of Bento's old Beetle, ribboning over the hills toward the coast, and he rolled down the window and sang, badly, to a song he did not know.",
+  "example": "Instead of: Bento was excited and free as he finally left home.",
+  "page": "",
+  "collocations": [
+   "the road unspools ahead",
+   "the road unspools before them"
+  ]
  }
 ];
