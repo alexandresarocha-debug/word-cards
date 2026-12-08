@@ -1553,5 +1553,18 @@ const CARDS = [
    "the road unspools ahead",
    "the road unspools before them"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "close ranks",
+  "pos": "idiom",
+  "meaning": "of a group, to draw together and present a united front, shielding one of their own from blame, criticism or outsiders",
+  "quote": "When the head chef burst through the swing doors demanding to know who had scorched the béarnaise, the line cooks closed ranks around young Ravi, shoulders squared at their stations, ladles moving, every face suddenly absorbed in its own pan.",
+  "example": "Instead of: The cooks were loyal to Ravi and protected him from the chef's anger.",
+  "page": "",
+  "collocations": [
+   "close ranks around one of their own",
+   "close ranks against criticism"
+  ]
  }
 ];
