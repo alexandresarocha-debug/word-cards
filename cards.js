@@ -1566,5 +1566,18 @@ const CARDS = [
    "close ranks around one of their own",
    "close ranks against criticism"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "bite off one's words",
+  "pos": "idiom",
+  "meaning": "to speak in short, clipped bursts, cutting each word off sharply out of anger or barely contained contempt",
+  "quote": "Captain Varga bit off her words one at a time, \"Who. Tied. That. Line.\", while rain streamed from the brim of her hat and the shredded mainsail cracked overhead like a whip.",
+  "example": "Instead of: The captain was furious with the crew for losing the mainsail.",
+  "page": "",
+  "collocations": [
+   "bite off each word",
+   "bite off her words one at a time"
+  ]
  }
 ];
