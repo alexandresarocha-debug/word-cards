@@ -1579,5 +1579,18 @@ const CARDS = [
    "bite off each word",
    "bite off her words one at a time"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "the penny drops",
+  "pos": "idiom",
+  "meaning": "a sudden moment of understanding arrives after a delay",
+  "quote": "Somewhere past the third tunnel the penny dropped: Odile slapped her palm against the window, laughed into her scarf, and turned to her grandfather, who was already grinning behind his newspaper.",
+  "example": "Instead of: Odile finally understood the riddle her grandfather had told her on the train.",
+  "page": "",
+  "collocations": [
+   "then the penny dropped",
+   "waiting for the penny to drop"
+  ]
  }
 ];
