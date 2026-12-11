@@ -1592,5 +1592,18 @@ const CARDS = [
    "then the penny dropped",
    "waiting for the penny to drop"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "puff out one's chest",
+  "pos": "idiom",
+  "meaning": "to swell your chest and square your shoulders out of pride or triumph",
+  "quote": "When the red kite caught the wind above the rooftops and held, Lior puffed out his chest, planted his sandals wide on the warm tiles, and let the string sing through his fingers so the whole street could see whose kite it was.",
+  "example": "Instead of: Lior was very proud of the kite he had built.",
+  "page": "",
+  "collocations": [
+   "puff out his chest with pride",
+   "puffed out her chest proudly"
+  ]
  }
 ];
