@@ -1605,5 +1605,18 @@ const CARDS = [
    "puff out his chest with pride",
    "puffed out her chest proudly"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "light pools",
+  "pos": "verb phrase",
+  "meaning": "light gathers in a soft patch on a surface, leaving the rest in shadow",
+  "quote": "Long after the last guest had gone, lamplight pooled on the scrubbed oak table, and Amara sat inside its small gold circle, licking cinnamon sugar from her thumb while the rest of the kitchen slept in shadow.",
+  "example": "Instead of: The old kitchen felt warm and peaceful after the party.",
+  "page": "",
+  "collocations": [
+   "lamplight pooled on the table",
+   "a pool of light on the floor"
+  ]
  }
 ];
