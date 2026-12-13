@@ -1618,5 +1618,18 @@ const CARDS = [
    "lamplight pooled on the table",
    "a pool of light on the floor"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "barrel through",
+  "pos": "phrasal verb",
+  "meaning": "to charge forward with heavy, unstoppable momentum, pushing past whatever is in the way",
+  "quote": "Kofi barreled through the festival crowd, ducking under a sagging string of paper lanterns and scattering a cart's worth of oranges, and skidded into the front row just as his sister drew breath for the final chorus.",
+  "example": "Instead of: Kofi was desperate to reach the stage before his sister finished her song.",
+  "page": "",
+  "collocations": [
+   "barrel through the crowd",
+   "barreled through the door"
+  ]
  }
 ];
