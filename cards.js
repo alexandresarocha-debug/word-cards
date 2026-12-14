@@ -1631,5 +1631,18 @@ const CARDS = [
    "barrel through the crowd",
    "barreled through the door"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "swallow someone up",
+  "pos": "phrasal verb",
+  "meaning": "of a place or crowd, to engulf someone so completely they seem to vanish inside it",
+  "quote": "The moment the bell above the door fell still, the old bookshop swallowed Yusuf up: he slipped between leaning towers of atlases and sea stories, and when his mother called his name an hour later, only a small, happy voice answered from somewhere deep among the stacks.",
+  "example": "Instead of: Yusuf loved the old bookshop and always lost track of time there.",
+  "page": "",
+  "collocations": [
+   "the crowd swallowed him up",
+   "swallowed up by the fog"
+  ]
  }
 ];
