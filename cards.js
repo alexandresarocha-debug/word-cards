@@ -1644,5 +1644,18 @@ const CARDS = [
    "the crowd swallowed him up",
    "swallowed up by the fog"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "lock eyes with someone",
+  "pos": "idiom",
+  "meaning": "to meet someone's gaze and hold it, so everything else falls away",
+  "quote": "Halfway through the waltz, Noor locked eyes with the stranger leaning by the frosted window; she missed a step, laughed at herself, and kept turning, and each time the music swung her back toward the glass, he was still watching.",
+  "example": "Instead of: Noor was instantly attracted to a stranger at the winter ball.",
+  "page": "",
+  "collocations": [
+   "locked eyes across the room",
+   "lock eyes for a moment"
+  ]
  }
 ];
