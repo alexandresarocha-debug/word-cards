@@ -1657,5 +1657,18 @@ const CARDS = [
    "locked eyes across the room",
    "lock eyes for a moment"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "trail off",
+  "pos": "phrasal verb",
+  "meaning": "of a voice or sentence, to grow fainter and stop before it is finished",
+  "quote": "\"We'd row the skiff out past the breakwater before dawn, Rafa at the oars, the whole bay gone silver, and...\" Teodoro's voice trailed off; he turned a mussel shell over in his weathered fingers and watched the tide tug at the lantern light on the sand.",
+  "example": "Instead of: Old Teodoro grew nostalgic remembering the mornings he sailed with his brother.",
+  "page": "",
+  "collocations": [
+   "her voice trailed off",
+   "the sentence trailed off"
+  ]
  }
 ];
