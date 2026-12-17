@@ -1670,5 +1670,18 @@ const CARDS = [
    "her voice trailed off",
    "the sentence trailed off"
   ]
- }
+ },
+ {
+ "book": "Aleksei's phrases",
+ "word": "spread like wildfire",
+ "pos": "idiom",
+ "meaning": "to pass from person to person, or place to place, with startling speed and unstoppable force",
+ "quote": "When old Matteo began to sing between the vines, the tune spread like wildfire down the terraces: pickers straightened from their baskets one by one, secateurs clicking time against the stakes, until the whole hillside rang with it and even the mule flicked its ears to the beat.",
+ "example": "Instead of: Soon everyone in the vineyard was in a cheerful mood.",
+ "page": "",
+ "collocations": [
+  "the rumor spread like wildfire",
+  "news spread like wildfire"
+ ]
+}
 ];
