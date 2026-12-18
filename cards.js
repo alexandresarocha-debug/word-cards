@@ -1683,5 +1683,18 @@ const CARDS = [
   "the rumor spread like wildfire",
   "news spread like wildfire"
  ]
-}
+},
+ {
+  "book": "Aleksei's phrases",
+  "word": "sag with relief",
+  "pos": "idiom",
+  "meaning": "to let the body go loose and heavy all at once as held-in tension drains away",
+  "quote": "When the last climber's headlamp bobbed over the ridge, Sigrid sagged with relief against the doorframe of the mountain hut, her breath smoking out of her in one long ribbon, and only then did she notice the tea gone cold in her mittened hands.",
+  "example": "Instead of: Sigrid was relieved that the last climber had made it back to the hut safely.",
+  "page": "",
+  "collocations": [
+   "sag with relief",
+   "sagged with relief against the door"
+  ]
+ }
 ];
