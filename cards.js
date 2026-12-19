@@ -1696,5 +1696,18 @@ const CARDS = [
    "sag with relief",
    "sagged with relief against the door"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "hang heavy in the air",
+  "pos": "idiom",
+  "meaning": "to linger so thickly in a space (of a scent, heat, silence or mood) that it seems to carry physical weight",
+  "quote": "Inside the glasshouse, the scent of wet peat and crushed jasmine hung heavy in the air; condensation beaded along the iron ribs overhead, and Camilo let his sketchbook slip shut across his knees, content simply to breathe it in.",
+  "example": "Instead of: The old conservatory was hot and humid, smelled strongly of damp earth and blooming jasmine, and made Camilo feel drowsy and enchanted.",
+  "page": "",
+  "collocations": [
+   "a scent hanging heavy in the air",
+   "silence hanging heavy in the air"
+  ]
  }
 ];
