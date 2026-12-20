@@ -1709,5 +1709,18 @@ const CARDS = [
    "a scent hanging heavy in the air",
    "silence hanging heavy in the air"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "steal away",
+  "pos": "idiom",
+  "meaning": "to leave quietly and unnoticed, slipping away before anyone registers it",
+  "quote": "While the uncles raised their glasses for a third toast, Paloma eased her chair back on the flagstones and stole away through the archway, her heels silent on the gravel until only the scent of rosemary and the faint swell of the accordion followed her into the orchard.",
+  "example": "Instead of: Paloma grew tired of the noisy wedding banquet and wanted a few minutes of peace outside.",
+  "page": "",
+  "collocations": [
+   "steal away from the party",
+   "stole away into the night"
+  ]
  }
 ];
