@@ -1672,18 +1672,18 @@ const CARDS = [
   ]
  },
  {
- "book": "Aleksei's phrases",
- "word": "spread like wildfire",
- "pos": "idiom",
- "meaning": "to pass from person to person, or place to place, with startling speed and unstoppable force",
- "quote": "When old Matteo began to sing between the vines, the tune spread like wildfire down the terraces: pickers straightened from their baskets one by one, secateurs clicking time against the stakes, until the whole hillside rang with it and even the mule flicked its ears to the beat.",
- "example": "Instead of: Soon everyone in the vineyard was in a cheerful mood.",
- "page": "",
- "collocations": [
-  "the rumor spread like wildfire",
-  "news spread like wildfire"
- ]
-},
+  "book": "Aleksei's phrases",
+  "word": "spread like wildfire",
+  "pos": "idiom",
+  "meaning": "to pass from person to person, or place to place, with startling speed and unstoppable force",
+  "quote": "When old Matteo began to sing between the vines, the tune spread like wildfire down the terraces: pickers straightened from their baskets one by one, secateurs clicking time against the stakes, until the whole hillside rang with it and even the mule flicked its ears to the beat.",
+  "example": "Instead of: Soon everyone in the vineyard was in a cheerful mood.",
+  "page": "",
+  "collocations": [
+   "the rumor spread like wildfire",
+   "news spread like wildfire"
+  ]
+ },
  {
   "book": "Aleksei's phrases",
   "word": "sag with relief",
@@ -1721,6 +1721,19 @@ const CARDS = [
   "collocations": [
    "steal away from the party",
    "stole away into the night"
+  ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "bear down on",
+  "pos": "phrasal verb",
+  "meaning": "to advance swiftly and forcefully toward someone or something, looming larger as the distance closes",
+  "quote": "Across the flat golden steppe, a bruise-colored thunderhead bore down on the caravan, blotting out the horizon mile by mile until the dry grass flattened in one sudden rush of cold wind and Soraya threw her weight against the canvas flap to lash it shut.",
+  "example": "Instead of: Soraya saw the massive storm approaching quickly across the plain and hurried to secure the tent.",
+  "page": "",
+  "collocations": [
+   "a storm bearing down on the coast",
+   "bear down on the enemy"
   ]
  }
 ];
