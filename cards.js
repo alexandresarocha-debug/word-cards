@@ -1735,5 +1735,18 @@ const CARDS = [
    "a storm bearing down on the coast",
    "bear down on the enemy"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "give someone a wide berth",
+  "pos": "idiom",
+  "meaning": "to steer well clear of a person or thing, leaving generous space out of caution or wariness",
+  "quote": "Until the first pot of dark roast came off the stove, even the boldest apprentices gave Bram a wide berth, skirting his flour-dusted bench in a neat half-circle and sliding trays of warm rye across the marble at arm's length.",
+  "example": "Instead of: Everyone in the bakery knew that Bram was in a terrible temper before his morning coffee and kept out of his way.",
+  "page": "",
+  "collocations": [
+   "give the dog a wide berth",
+   "gave him a wide berth"
+  ]
  }
 ];
