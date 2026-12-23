@@ -1748,5 +1748,18 @@ const CARDS = [
    "give the dog a wide berth",
    "gave him a wide berth"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "hold forth",
+  "pos": "idiom",
+  "meaning": "to speak at length, with confident, theatrical gusto, taking command of the floor",
+  "quote": "Perched on an overturned crate at the Sunday flea market, Gideon held forth on the virtues of nineteenth-century brass compasses, gesturing with a tarnished bezel while two schoolboys and a bewildered cyclist stood transfixed beside his folding table.",
+  "example": "Instead of: Gideon loved showing off everything he knew about old brass compasses to anyone who stopped by his flea-market stall.",
+  "page": "",
+  "collocations": [
+   "hold forth on politics",
+   "hold forth to a captive audience"
+  ]
  }
 ];
