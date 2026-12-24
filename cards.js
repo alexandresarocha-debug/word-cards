@@ -1761,5 +1761,18 @@ const CARDS = [
    "hold forth on politics",
    "hold forth to a captive audience"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "cast a long shadow",
+  "pos": "idiom",
+  "meaning": "to exert a lasting influence or lingering presence that keeps shaping people or places long after the original figure has passed",
+  "quote": "Ten winters after her grandmother's death, the old woman still cast a long shadow across the workshop: Mireille laid her plane beside the master's boxwood calipers, glanced up at the faded portrait above the glue pot, and shaved the spruce belly half a millimeter thinner than she dared.",
+  "example": "Instead of: Even years after her grandmother died, Mireille still felt the weight of her legendary reputation as a violin maker.",
+  "page": "",
+  "collocations": [
+   "cast a long shadow over the family",
+   "his legacy cast a long shadow"
+  ]
  }
 ];
