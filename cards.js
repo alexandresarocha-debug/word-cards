@@ -1774,5 +1774,18 @@ const CARDS = [
    "cast a long shadow over the family",
    "his legacy cast a long shadow"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "ring out",
+  "pos": "phrasal verb",
+  "meaning": "of a sound, voice, or laugh, to carry clearly and resonantly through the air",
+  "quote": "When the mayor tripped over the hem of his ceremonial sash, Nadia's laugh rang out across the frost-rimmed courtyard, bright as a struck bell, and within seconds even the sternest aldermen were ducking their chins into their wool collars to hide their grins.",
+  "example": "Instead of: Nadia's unexpected laughter broke the stiff, formal mood of the stone courtyard.",
+  "page": "",
+  "collocations": [
+   "laughter rang out",
+   "a shot rang out"
+  ]
  }
 ];
