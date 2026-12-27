@@ -1787,5 +1787,18 @@ const CARDS = [
    "laughter rang out",
    "a shot rang out"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "strike out",
+  "pos": "phrasal verb",
+  "meaning": "to set off briskly and decisively in a new direction, especially away from shelter or the beaten path",
+  "quote": "Leaving the chatter of the harbor ferry behind, Ewan hitched his canvas pack higher, stepped off the cobbled quay onto the red dirt track, and struck out toward the cedar ridge, his boots raising small puffs of warm dust as the village roofs shrank below him.",
+  "example": "Instead of: Ewan was eager to leave the tour group behind and explore the island on his own.",
+  "page": "",
+  "collocations": [
+   "strike out on his own",
+   "strike out across the open country"
+  ]
  }
 ];
