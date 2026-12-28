@@ -1800,5 +1800,18 @@ const CARDS = [
    "strike out on his own",
    "strike out across the open country"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "kick up one's heels",
+  "pos": "idiom",
+  "meaning": "to celebrate with lively, carefree abandon, often by dancing",
+  "quote": "When the final cart rolled into the barn and the great doors thudded shut, Agnieszka flung her straw hat onto a hay bale, seized the nearest farmhand by both hands, and kicked up her heels to the fiddler's reel, her boots scuffing gold dust from the threshing floor while the lanterns swung above them.",
+  "example": "Instead of: Agnieszka was overjoyed that the last of the apple harvest was finally safely in the barn.",
+  "page": "",
+  "collocations": [
+   "kick up one's heels",
+   "kick up her heels at the dance"
+  ]
  }
 ];
