@@ -1813,5 +1813,18 @@ const CARDS = [
    "kick up one's heels",
    "kick up her heels at the dance"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "look someone up and down",
+  "pos": "phrasal verb",
+  "meaning": "to run one's eyes slowly from a person's head to their feet, taking their measure",
+  "quote": "When the stranger paused in the doorway of the dance hall, rain still beading on his collar, Celeste looked him up and down, from the wet wool to the mud on his boots, then turned back to her partner and let the waltz carry her away.",
+  "example": "Instead of: Celeste was unimpressed by the stranger who arrived late to the dance.",
+  "page": "",
+  "collocations": [
+   "looked him up and down",
+   "look her up and down"
+  ]
  }
 ];
