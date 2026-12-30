@@ -1826,5 +1826,18 @@ const CARDS = [
    "looked him up and down",
    "look her up and down"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "creep up on",
+  "pos": "phrasal verb",
+  "meaning": "of nightfall, a season, the tide or time itself, to arrive so gradually and quietly that one does not notice it until it is already all around",
+  "quote": "Up on the tenement roof, Hamid was so absorbed in mending the kite's torn silk that dusk crept up on him: the ochre walls cooled to violet, the swifts gave way to bats, and only when the call to prayer rose from the old city did he look up and find he could no longer see the thread against the sky.",
+  "example": "Instead of: Hamid enjoyed repairing the kite so much that he did not notice it had grown dark.",
+  "page": "",
+  "collocations": [
+   "dusk crept up on him",
+   "winter creeps up on you"
+  ]
  }
 ];
