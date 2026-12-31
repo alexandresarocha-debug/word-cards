@@ -1839,5 +1839,18 @@ const CARDS = [
    "dusk crept up on him",
    "winter creeps up on you"
   ]
+ } ,
+ {
+  "book": "Aleksei's phrases",
+  "word": "rattle off",
+  "pos": "phrasal verb",
+  "meaning": "to say a list, figures, or a string of words rapidly and fluently, without pause",
+  "quote": "As the trawler pitched into the swell, Kofi braced a hip against the galley stove and rattled off the night's orders without once glancing at the chalkboard: six bowls of chowder, two without onion, bread for the skipper, coffee black as tar for the wheelhouse, all while flipping fritters with a flick of the wrist and a grin the deckhands had come to trust.",
+  "example": "Instead of: Kofi was an experienced and confident ship's cook who knew every crew member's order by memory.",
+  "page": "",
+  "collocations": [
+   "rattle off a list",
+   "rattled off the orders"
+  ]
  }
 ];
