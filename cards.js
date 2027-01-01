@@ -1852,5 +1852,18 @@ const CARDS = [
    "rattle off a list",
    "rattled off the orders"
   ]
+ },
+ {
+  "book": "Aleksei's phrases",
+  "word": "like moths to a flame",
+  "pos": "idiom",
+  "meaning": "drawn irresistibly toward something bright, exciting or alluring, often closer than is wise",
+  "quote": "At midnight the shepherds lit the great juniper pyre in the village square, and the children came to it like moths to a flame, shuffling closer in their wool mittens until the heat pinked their cheeks and Leopold had to hook his little sister back by her hood, sparks whirling up past the bell tower.",
+  "example": "Instead of: The village children were fascinated by the New Year's bonfire and wanted to get as close to it as they could.",
+  "page": "",
+  "collocations": [
+   "drawn like moths to a flame",
+   "come like moths to a flame"
+  ]
  }
 ];
