@@ -1865,5 +1865,18 @@ const CARDS = [
    "drawn like moths to a flame",
    "come like moths to a flame"
   ]
+ } ,
+ {
+  "book": "Aleksei's phrases",
+  "word": "thread one's way through",
+  "pos": "idiom",
+  "meaning": "to move carefully through a crowded or cluttered space, following the narrow gaps",
+  "quote": "The instant Teodor spotted his grandmother's red scarf at the far end of the platform, he hoisted the cake tin above his head and threaded his way through the New Year's Day crowd, sidestepping a porter's trolley, ducking under a tangle of balloons, murmuring apologies over a shoulder until the last suitcase parted and she opened her arms.",
+  "example": "Instead of: Teodor was delighted to see his grandmother at the busy station and hurried to reach her.",
+  "page": "",
+  "collocations": [
+   "thread one's way through a crowd",
+   "threaded his way through the market"
+  ]
  }
 ];
